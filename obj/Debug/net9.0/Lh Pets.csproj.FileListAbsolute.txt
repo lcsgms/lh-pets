@@ -1,0 +1,37 @@
+C:\Users\SALC\OneDrive\Área de Trabalho\Lh Pets\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\SALC\OneDrive\Área de Trabalho\Lh Pets\bin\Debug\net9.0\appsettings.json
+C:\Users\SALC\OneDrive\Área de Trabalho\Lh Pets\bin\Debug\net9.0\Lh Pets.staticwebassets.endpoints.json
+C:\Users\SALC\OneDrive\Área de Trabalho\Lh Pets\bin\Debug\net9.0\Lh Pets.exe
+C:\Users\SALC\OneDrive\Área de Trabalho\Lh Pets\bin\Debug\net9.0\Lh Pets.deps.json
+C:\Users\SALC\OneDrive\Área de Trabalho\Lh Pets\bin\Debug\net9.0\Lh Pets.runtimeconfig.json
+C:\Users\SALC\OneDrive\Área de Trabalho\Lh Pets\bin\Debug\net9.0\Lh Pets.dll
+C:\Users\SALC\OneDrive\Área de Trabalho\Lh Pets\bin\Debug\net9.0\Lh Pets.pdb
+C:\Users\SALC\OneDrive\Área de Trabalho\Lh Pets\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\SALC\OneDrive\Área de Trabalho\Lh Pets\obj\Debug\net9.0\Lh Pets.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\SALC\OneDrive\Área de Trabalho\Lh Pets\obj\Debug\net9.0\Lh Pets.AssemblyInfoInputs.cache
+C:\Users\SALC\OneDrive\Área de Trabalho\Lh Pets\obj\Debug\net9.0\Lh Pets.AssemblyInfo.cs
+C:\Users\SALC\OneDrive\Área de Trabalho\Lh Pets\obj\Debug\net9.0\Lh Pets.csproj.CoreCompileInputs.cache
+C:\Users\SALC\OneDrive\Área de Trabalho\Lh Pets\obj\Debug\net9.0\Lh Pets.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\SALC\OneDrive\Área de Trabalho\Lh Pets\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\SALC\OneDrive\Área de Trabalho\Lh Pets\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\SALC\OneDrive\Área de Trabalho\Lh Pets\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\SALC\OneDrive\Área de Trabalho\Lh Pets\obj\Debug\net9.0\scopedcss\bundle\Lh Pets.styles.css
+C:\Users\SALC\OneDrive\Área de Trabalho\Lh Pets\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\SALC\OneDrive\Área de Trabalho\Lh Pets\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\SALC\OneDrive\Área de Trabalho\Lh Pets\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\SALC\OneDrive\Área de Trabalho\Lh Pets\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\SALC\OneDrive\Área de Trabalho\Lh Pets\obj\Debug\net9.0\Lh Pets.dll
+C:\Users\SALC\OneDrive\Área de Trabalho\Lh Pets\obj\Debug\net9.0\refint\Lh Pets.dll
+C:\Users\SALC\OneDrive\Área de Trabalho\Lh Pets\obj\Debug\net9.0\Lh Pets.pdb
+C:\Users\SALC\OneDrive\Área de Trabalho\Lh Pets\obj\Debug\net9.0\Lh Pets.genruntimeconfig.cache
+C:\Users\SALC\OneDrive\Área de Trabalho\Lh Pets\obj\Debug\net9.0\ref\Lh Pets.dll
+C:\Users\SALC\OneDrive\Área de Trabalho\Lh Pets\bin\Debug\net9.0\Lh Pets.staticwebassets.runtime.json
+C:\Users\SALC\OneDrive\Área de Trabalho\Lh Pets\obj\Debug\net9.0\compressed\qc4rshkvou-w8azcrng4d.gz
+C:\Users\SALC\OneDrive\Área de Trabalho\Lh Pets\obj\Debug\net9.0\Lh Pets.csproj.AssemblyReference.cache
+C:\Users\SALC\OneDrive\Área de Trabalho\Lh Pets\bin\Debug\net9.0\System.Data.SqlClient.dll
+C:\Users\SALC\OneDrive\Área de Trabalho\Lh Pets\bin\Debug\net9.0\runtimes\win-arm64\native\sni.dll
+C:\Users\SALC\OneDrive\Área de Trabalho\Lh Pets\bin\Debug\net9.0\runtimes\win-x64\native\sni.dll
+C:\Users\SALC\OneDrive\Área de Trabalho\Lh Pets\bin\Debug\net9.0\runtimes\win-x86\native\sni.dll
+C:\Users\SALC\OneDrive\Área de Trabalho\Lh Pets\bin\Debug\net9.0\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\SALC\OneDrive\Área de Trabalho\Lh Pets\bin\Debug\net9.0\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\SALC\OneDrive\Área de Trabalho\Lh Pets\obj\Debug\net9.0\Lh Pets.csproj.Up2Date
